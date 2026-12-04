@@ -3,6 +3,8 @@
 
 #include <queue>
 #include <cstddef>
+#include <atomic>
+#include <cstdint>
 #include <pthread.h>
 
 // Thread-safe FIFO queue using POSIX pthreads mutex and condition variable.
@@ -27,10 +29,13 @@ public:
     // Push an item. Blocks if the queue is full until space is available.
     void push(const T& item) {
         pthread_mutex_lock(&mutex_);
+        if (queue_.size() >= max_size_) blocked_pushes_.fetch_add(1, std::memory_order_relaxed);
         while (queue_.size() >= max_size_) {
             pthread_cond_wait(&cond_not_full_, &mutex_);
         }
         queue_.push(item);
+        if (queue_.size() > peak_depth_.load(std::memory_order_relaxed))
+            peak_depth_.store(queue_.size(), std::memory_order_relaxed);
         pthread_cond_signal(&cond_not_empty_);
         pthread_mutex_unlock(&mutex_);
     }
@@ -85,12 +90,17 @@ public:
         return e;
     }
 
+    size_t peakDepth() const { return peak_depth_.load(std::memory_order_relaxed); }
+    uint64_t blockedPushes() const { return blocked_pushes_.load(std::memory_order_relaxed); }
+
 private:
     std::queue<T>      queue_;
     mutable pthread_mutex_t mutex_;
     pthread_cond_t     cond_not_empty_;
     pthread_cond_t     cond_not_full_;
     size_t             max_size_;
+    std::atomic<size_t> peak_depth_{0};
+    std::atomic<uint64_t> blocked_pushes_{0};
 };
 
 #endif // THREAD_SAFE_QUEUE_H

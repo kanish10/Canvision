@@ -4,9 +4,11 @@
 #include <string>
 #include <cstdint>
 
-// Portable CAN frame struct (mirrors linux/can.h)
-// Defined here so mock-only builds don't need kernel headers
-#ifndef CAN_FRAME_DEFINED
+// Use one canonical frame definition in every Linux translation unit.
+// Other platforms can still build the mock interface without kernel headers.
+#ifdef __linux__
+#include <linux/can.h>
+#elif !defined(CAN_FRAME_DEFINED)
 #define CAN_FRAME_DEFINED
 struct can_frame {
     uint32_t can_id;
