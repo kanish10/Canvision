@@ -1,0 +1,9 @@
+.git
+build*
+**/node_modules
+**/dist
+**/*.db
+**/*.db.lock
+perf/results
+perf/kafka-results/runs
+fleet-monitor/fleet-monitor

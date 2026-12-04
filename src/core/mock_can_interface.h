@@ -28,6 +28,7 @@ public:
 
 private:
     bool     open_{ false };
+    double steer_angle_{0.0};
     std::chrono::steady_clock::time_point start_time_;
 
     // All 12 simulated signals with their schedules
@@ -37,7 +38,7 @@ private:
     int64_t elapsedUs() const;
 
     // Fill a can_frame based on elapsed time and signal type
-    void generateFrame(can_frame& frame, uint32_t can_id, double elapsed_sec) const;
+    void generateFrame(can_frame& frame, uint32_t can_id, double elapsed_sec);
 };
 
 #endif // MOCK_CAN_INTERFACE_H

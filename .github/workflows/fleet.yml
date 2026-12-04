@@ -1,0 +1,46 @@
+name: Fleet pipeline
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  monitor:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: fleet-monitor
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with:
+          go-version-file: fleet-monitor/go.mod
+          cache-dependency-path: fleet-monitor/go.sum
+      - run: go test -race -count=1 -timeout=180s ./...
+      - run: go vet ./...
+
+  bridge:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update && sudo apt-get install -y cmake g++ pkg-config librdkafka-dev
+      - run: cmake -S . -B build-bridge -DCMAKE_BUILD_TYPE=Release -DCANVISION_GUI=OFF -DCANVISION_KAFKA=ON
+      - run: cmake --build build-bridge --parallel 2
+
+  dashboard:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: fleet-dashboard
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: fleet-dashboard/package-lock.json
+      - run: npm ci
+      - run: npm run build

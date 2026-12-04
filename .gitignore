@@ -1,4 +1,14 @@
 build/
+build-*/
+**/node_modules/
+**/dist/
+**/.vite/
+**/*.tsbuildinfo
+**/*.db
+**/*.db.lock
+fleet-monitor/fleet-monitor
+fleet-monitor/bin/
+__pycache__/
 *.o
 *.a
 *.so
