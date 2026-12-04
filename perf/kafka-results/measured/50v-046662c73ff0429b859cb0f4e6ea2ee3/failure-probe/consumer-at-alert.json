@@ -1,0 +1,313 @@
+{
+  "consumer_lag": 155,
+  "duplicates": 0,
+  "lag_samples": 55,
+  "latency_samples": 0,
+  "max_consumer_lag": 917,
+  "processed": 25679,
+  "received": 25679,
+  "rejected": 0,
+  "sequence_gaps": 0,
+  "streams": [
+    {
+      "last_sequence": 520,
+      "processed": 520,
+      "session_id": "50v-046662c73ff0429b859cb0f4e6ea2ee3-failure-probe",
+      "vehicle_id": "fleet-1"
+    },
+    {
+      "last_sequence": 520,
+      "processed": 520,
+      "session_id": "50v-046662c73ff0429b859cb0f4e6ea2ee3-failure-probe",
+      "vehicle_id": "fleet-10"
+    },
+    {
+      "last_sequence": 514,
+      "processed": 514,
+      "session_id": "50v-046662c73ff0429b859cb0f4e6ea2ee3-failure-probe",
+      "vehicle_id": "fleet-11"
+    },
+    {
+      "last_sequence": 515,
+      "processed": 515,
+      "session_id": "50v-046662c73ff0429b859cb0f4e6ea2ee3-failure-probe",
+      "vehicle_id": "fleet-12"
+    },
+    {
+      "last_sequence": 516,
+      "processed": 516,
+      "session_id": "50v-046662c73ff0429b859cb0f4e6ea2ee3-failure-probe",
+      "vehicle_id": "fleet-13"
+    },
+    {
+      "last_sequence": 517,
+      "processed": 517,
+      "session_id": "50v-046662c73ff0429b859cb0f4e6ea2ee3-failure-probe",
+      "vehicle_id": "fleet-14"
+    },
+    {
+      "last_sequence": 519,
+      "processed": 519,
+      "session_id": "50v-046662c73ff0429b859cb0f4e6ea2ee3-failure-probe",
+      "vehicle_id": "fleet-15"
+    },
+    {
+      "last_sequence": 515,
+      "processed": 515,
+      "session_id": "50v-046662c73ff0429b859cb0f4e6ea2ee3-failure-probe",
+      "vehicle_id": "fleet-16"
+    },
+    {
+      "last_sequence": 519,
+      "processed": 519,
+      "session_id": "50v-046662c73ff0429b859cb0f4e6ea2ee3-failure-probe",
+      "vehicle_id": "fleet-17"
+    },
+    {
+      "last_sequence": 516,
+      "processed": 516,
+      "session_id": "50v-046662c73ff0429b859cb0f4e6ea2ee3-failure-probe",
+      "vehicle_id": "fleet-18"
+    },
+    {
+      "last_sequence": 516,
+      "processed": 516,
+      "session_id": "50v-046662c73ff0429b859cb0f4e6ea2ee3-failure-probe",
+      "vehicle_id": "fleet-19"
+    },
+    {
+      "last_sequence": 516,
+      "processed": 516,
+      "session_id": "50v-046662c73ff0429b859cb0f4e6ea2ee3-failure-probe",
+      "vehicle_id": "fleet-2"
+    },
+    {
+      "last_sequence": 519,
+      "processed": 519,
+      "session_id": "50v-046662c73ff0429b859cb0f4e6ea2ee3-failure-probe",
+      "vehicle_id": "fleet-20"
+    },
+    {
+      "last_sequence": 518,
+      "processed": 518,
+      "session_id": "50v-046662c73ff0429b859cb0f4e6ea2ee3-failure-probe",
+      "vehicle_id": "fleet-21"
+    },
+    {
+      "last_sequence": 519,
+      "processed": 519,
+      "session_id": "50v-046662c73ff0429b859cb0f4e6ea2ee3-failure-probe",
+      "vehicle_id": "fleet-22"
+    },
+    {
+      "last_sequence": 520,
+      "processed": 520,
+      "session_id": "50v-046662c73ff0429b859cb0f4e6ea2ee3-failure-probe",
+      "vehicle_id": "fleet-23"
+    },
+    {
+      "last_sequence": 516,
+      "processed": 516,
+      "session_id": "50v-046662c73ff0429b859cb0f4e6ea2ee3-failure-probe",
+      "vehicle_id": "fleet-24"
+    },
+    {
+      "last_sequence": 519,
+      "processed": 519,
+      "session_id": "50v-046662c73ff0429b859cb0f4e6ea2ee3-failure-probe",
+      "vehicle_id": "fleet-25"
+    },
+    {
+      "last_sequence": 514,
+      "processed": 514,
+      "session_id": "50v-046662c73ff0429b859cb0f4e6ea2ee3-failure-probe",
+      "vehicle_id": "fleet-26"
+    },
+    {
+      "last_sequence": 521,
+      "processed": 521,
+      "session_id": "50v-046662c73ff0429b859cb0f4e6ea2ee3-failure-probe",
+      "vehicle_id": "fleet-27"
+    },
+    {
+      "last_sequence": 517,
+      "processed": 517,
+      "session_id": "50v-046662c73ff0429b859cb0f4e6ea2ee3-failure-probe",
+      "vehicle_id": "fleet-28"
+    },
+    {
+      "last_sequence": 518,
+      "processed": 518,
+      "session_id": "50v-046662c73ff0429b859cb0f4e6ea2ee3-failure-probe",
+      "vehicle_id": "fleet-29"
+    },
+    {
+      "last_sequence": 516,
+      "processed": 516,
+      "session_id": "50v-046662c73ff0429b859cb0f4e6ea2ee3-failure-probe",
+      "vehicle_id": "fleet-3"
+    },
+    {
+      "last_sequence": 512,
+      "processed": 512,
+      "session_id": "50v-046662c73ff0429b859cb0f4e6ea2ee3-failure-probe",
+      "vehicle_id": "fleet-30"
+    },
+    {
+      "last_sequence": 521,
+      "processed": 521,
+      "session_id": "50v-046662c73ff0429b859cb0f4e6ea2ee3-failure-probe",
+      "vehicle_id": "fleet-31"
+    },
+    {
+      "last_sequence": 516,
+      "processed": 516,
+      "session_id": "50v-046662c73ff0429b859cb0f4e6ea2ee3-failure-probe",
+      "vehicle_id": "fleet-32"
+    },
+    {
+      "last_sequence": 516,
+      "processed": 516,
+      "session_id": "50v-046662c73ff0429b859cb0f4e6ea2ee3-failure-probe",
+      "vehicle_id": "fleet-33"
+    },
+    {
+      "last_sequence": 518,
+      "processed": 518,
+      "session_id": "50v-046662c73ff0429b859cb0f4e6ea2ee3-failure-probe",
+      "vehicle_id": "fleet-34"
+    },
+    {
+      "last_sequence": 519,
+      "processed": 519,
+      "session_id": "50v-046662c73ff0429b859cb0f4e6ea2ee3-failure-probe",
+      "vehicle_id": "fleet-35"
+    },
+    {
+      "last_sequence": 519,
+      "processed": 519,
+      "session_id": "50v-046662c73ff0429b859cb0f4e6ea2ee3-failure-probe",
+      "vehicle_id": "fleet-36"
+    },
+    {
+      "last_sequence": 520,
+      "processed": 520,
+      "session_id": "50v-046662c73ff0429b859cb0f4e6ea2ee3-failure-probe",
+      "vehicle_id": "fleet-37"
+    },
+    {
+      "last_sequence": 521,
+      "processed": 521,
+      "session_id": "50v-046662c73ff0429b859cb0f4e6ea2ee3-failure-probe",
+      "vehicle_id": "fleet-38"
+    },
+    {
+      "last_sequence": 516,
+      "processed": 516,
+      "session_id": "50v-046662c73ff0429b859cb0f4e6ea2ee3-failure-probe",
+      "vehicle_id": "fleet-39"
+    },
+    {
+      "last_sequence": 519,
+      "processed": 519,
+      "session_id": "50v-046662c73ff0429b859cb0f4e6ea2ee3-failure-probe",
+      "vehicle_id": "fleet-4"
+    },
+    {
+      "last_sequence": 518,
+      "processed": 518,
+      "session_id": "50v-046662c73ff0429b859cb0f4e6ea2ee3-failure-probe",
+      "vehicle_id": "fleet-40"
+    },
+    {
+      "last_sequence": 520,
+      "processed": 520,
+      "session_id": "50v-046662c73ff0429b859cb0f4e6ea2ee3-failure-probe",
+      "vehicle_id": "fleet-41"
+    },
+    {
+      "last_sequence": 520,
+      "processed": 520,
+      "session_id": "50v-046662c73ff0429b859cb0f4e6ea2ee3-failure-probe",
+      "vehicle_id": "fleet-42"
+    },
+    {
+      "last_sequence": 516,
+      "processed": 516,
+      "session_id": "50v-046662c73ff0429b859cb0f4e6ea2ee3-failure-probe",
+      "vehicle_id": "fleet-43"
+    },
+    {
+      "last_sequence": 519,
+      "processed": 519,
+      "session_id": "50v-046662c73ff0429b859cb0f4e6ea2ee3-failure-probe",
+      "vehicle_id": "fleet-44"
+    },
+    {
+      "last_sequence": 519,
+      "processed": 519,
+      "session_id": "50v-046662c73ff0429b859cb0f4e6ea2ee3-failure-probe",
+      "vehicle_id": "fleet-45"
+    },
+    {
+      "last_sequence": 517,
+      "processed": 517,
+      "session_id": "50v-046662c73ff0429b859cb0f4e6ea2ee3-failure-probe",
+      "vehicle_id": "fleet-46"
+    },
+    {
+      "last_sequence": 515,
+      "processed": 515,
+      "session_id": "50v-046662c73ff0429b859cb0f4e6ea2ee3-failure-probe",
+      "vehicle_id": "fleet-47"
+    },
+    {
+      "last_sequence": 519,
+      "processed": 519,
+      "session_id": "50v-046662c73ff0429b859cb0f4e6ea2ee3-failure-probe",
+      "vehicle_id": "fleet-48"
+    },
+    {
+      "last_sequence": 519,
+      "processed": 519,
+      "session_id": "50v-046662c73ff0429b859cb0f4e6ea2ee3-failure-probe",
+      "vehicle_id": "fleet-49"
+    },
+    {
+      "last_sequence": 517,
+      "processed": 517,
+      "session_id": "50v-046662c73ff0429b859cb0f4e6ea2ee3-failure-probe",
+      "vehicle_id": "fleet-5"
+    },
+    {
+      "last_sequence": 519,
+      "processed": 519,
+      "session_id": "50v-046662c73ff0429b859cb0f4e6ea2ee3-failure-probe",
+      "vehicle_id": "fleet-6"
+    },
+    {
+      "last_sequence": 517,
+      "processed": 517,
+      "session_id": "50v-046662c73ff0429b859cb0f4e6ea2ee3-failure-probe",
+      "vehicle_id": "fleet-7"
+    },
+    {
+      "last_sequence": 518,
+      "processed": 518,
+      "session_id": "50v-046662c73ff0429b859cb0f4e6ea2ee3-failure-probe",
+      "vehicle_id": "fleet-8"
+    },
+    {
+      "last_sequence": 519,
+      "processed": 519,
+      "session_id": "50v-046662c73ff0429b859cb0f4e6ea2ee3-failure-probe",
+      "vehicle_id": "fleet-9"
+    },
+    {
+      "last_sequence": 310,
+      "processed": 310,
+      "session_id": "50v-046662c73ff0429b859cb0f4e6ea2ee3-failure-probe",
+      "vehicle_id": "victim"
+    }
+  ]
+}

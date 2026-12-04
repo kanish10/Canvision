@@ -1,0 +1,145 @@
+{
+  "actual_warmup_seconds": 3.006886493,
+  "alert_observed_monotonic_ns": 21253306006903,
+  "alert_observed_timestamp_ns": 1796365662120218267,
+  "broker": "Redpanda v24.3.1 (Docker, single node)",
+  "commands": [
+    {
+      "argv": [
+        "docker",
+        "--host",
+        "unix:///var/run/docker.sock",
+        "compose",
+        "--project-name",
+        "canvision-fleet",
+        "exec",
+        "-T",
+        "redpanda",
+        "rpk",
+        "topic",
+        "delete",
+        "vehicle.can.frames",
+        "fleet.alerts",
+        "-X",
+        "brokers=localhost:9092"
+      ],
+      "cwd": "/workspace/CANVision",
+      "log": "/workspace/CANVision/perf/kafka-results/measured/10v-dcd84aa6fef74444804d197d6622708b/failure-probe/topic-reset.log"
+    },
+    {
+      "argv": [
+        "docker",
+        "--host",
+        "unix:///var/run/docker.sock",
+        "compose",
+        "--project-name",
+        "canvision-fleet",
+        "exec",
+        "-T",
+        "redpanda",
+        "rpk",
+        "topic",
+        "create",
+        "vehicle.can.frames",
+        "-p",
+        "12",
+        "-r",
+        "1",
+        "-X",
+        "brokers=localhost:9092"
+      ],
+      "cwd": "/workspace/CANVision",
+      "log": "/workspace/CANVision/perf/kafka-results/measured/10v-dcd84aa6fef74444804d197d6622708b/failure-probe/topic-reset.log"
+    },
+    {
+      "argv": [
+        "docker",
+        "--host",
+        "unix:///var/run/docker.sock",
+        "compose",
+        "--project-name",
+        "canvision-fleet",
+        "exec",
+        "-T",
+        "redpanda",
+        "rpk",
+        "topic",
+        "create",
+        "fleet.alerts",
+        "-p",
+        "3",
+        "-r",
+        "1",
+        "-X",
+        "brokers=localhost:9092"
+      ],
+      "cwd": "/workspace/CANVision",
+      "log": "/workspace/CANVision/perf/kafka-results/measured/10v-dcd84aa6fef74444804d197d6622708b/failure-probe/topic-reset.log"
+    },
+    {
+      "argv": [
+        "/workspace/CANVision/fleet-monitor/fleet-monitor",
+        "--brokers",
+        "127.0.0.1:19092",
+        "--group",
+        "canvision-bench-10v-dcd84aa6fef74444804d197d6622708b-failure-probe",
+        "--state-file",
+        "/workspace/CANVision/perf/kafka-results/measured/10v-dcd84aa6fef74444804d197d6622708b/failure-probe/monitor.db",
+        "--address",
+        "127.0.0.1:8090",
+        "--start-at-end"
+      ],
+      "cwd": "/workspace/CANVision",
+      "log": "/workspace/CANVision/perf/kafka-results/measured/10v-dcd84aa6fef74444804d197d6622708b/failure-probe/monitor.log"
+    },
+    {
+      "argv": [
+        "/workspace/CANVision/build-kafka/canvision-bridge",
+        "--brokers",
+        "127.0.0.1:19092",
+        "--rate",
+        "100",
+        "--session-id",
+        "10v-dcd84aa6fef74444804d197d6622708b-failure-probe",
+        "--vehicle-id",
+        "fleet",
+        "--vehicles",
+        "9",
+        "--stats-file",
+        "/workspace/CANVision/perf/kafka-results/measured/10v-dcd84aa6fef74444804d197d6622708b/failure-probe/producer-fleet.json"
+      ],
+      "cwd": "/workspace/CANVision",
+      "log": "/workspace/CANVision/perf/kafka-results/measured/10v-dcd84aa6fef74444804d197d6622708b/failure-probe/bridge-fleet.log"
+    },
+    {
+      "argv": [
+        "/workspace/CANVision/build-kafka/canvision-bridge",
+        "--brokers",
+        "127.0.0.1:19092",
+        "--rate",
+        "100",
+        "--session-id",
+        "10v-dcd84aa6fef74444804d197d6622708b-failure-probe",
+        "--vehicle-id",
+        "victim",
+        "--vehicles",
+        "1",
+        "--stats-file",
+        "/workspace/CANVision/perf/kafka-results/measured/10v-dcd84aa6fef74444804d197d6622708b/failure-probe/producer-victim.json"
+      ],
+      "cwd": "/workspace/CANVision",
+      "log": "/workspace/CANVision/perf/kafka-results/measured/10v-dcd84aa6fef74444804d197d6622708b/failure-probe/bridge-victim.log"
+    }
+  ],
+  "configured_rate_per_vehicle": 100,
+  "kill_monotonic_ns": 21251278981355,
+  "kill_timestamp_ns": 1796365660093189596,
+  "kill_to_alert_observed_ns": 2027025548,
+  "machine": "cdb23a2727d3",
+  "method": "separate probe; only victim terminated until its silent alert is observed",
+  "requested_warmup_seconds": 3.0,
+  "session_id": "10v-dcd84aa6fef74444804d197d6622708b-failure-probe",
+  "source": "mock",
+  "status": "complete",
+  "vehicles": 10
+}

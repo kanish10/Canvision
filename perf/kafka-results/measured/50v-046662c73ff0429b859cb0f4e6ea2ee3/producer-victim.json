@@ -1,0 +1,1 @@
+{"source":"mock","vehicle_count":1,"configured_rate_per_vehicle":100,"accepted":5929,"delivered":5929,"failed":0,"enqueue_errors":0,"duration_seconds":59.999678673,"session_id":"50v-046662c73ff0429b859cb0f4e6ea2ee3","per_vehicle":{"victim":{"accepted":5929,"delivered":5929,"failed":0,"last_sequence":5929}}}

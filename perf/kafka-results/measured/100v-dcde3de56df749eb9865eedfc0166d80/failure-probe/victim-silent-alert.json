@@ -1,0 +1,9 @@
+{
+  "created_timestamp_ns": 1796365803595589945,
+  "id": "52522e4979a6fc53b7dead50c8a492fa75bce6639c7e1214a66975c2bd8cc7ad",
+  "kind": "silent",
+  "last_seen_timestamp_ns": 1796365801512233340,
+  "message": "vehicle silent for over 2 seconds",
+  "trigger_timestamp_ns": 1796365803512233340,
+  "vehicle_id": "victim"
+}

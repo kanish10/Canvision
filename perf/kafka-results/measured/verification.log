@@ -1,0 +1,4 @@
+PASS: 10 mock vehicles; 59758 unique durable events; raw percentiles, monotonic durations, producer conservation and isolated failure probe verified
+PASS: 50 mock vehicles; 294967 unique durable events; raw percentiles, monotonic durations, producer conservation and isolated failure probe verified
+PASS: 100 mock vehicles; 568208 unique durable events; raw percentiles, monotonic durations, producer conservation and isolated failure probe verified
+PASS: 3 completed real-broker measurement configurations

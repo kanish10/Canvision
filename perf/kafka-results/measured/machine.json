@@ -1,0 +1,46 @@
+{
+  "argv": [
+    "perf/kafka-results/run.py",
+    "--bridge",
+    "build-kafka/canvision-bridge",
+    "--monitor",
+    "fleet-monitor/fleet-monitor",
+    "--brokers",
+    "127.0.0.1:19092",
+    "--vehicles",
+    "10",
+    "50",
+    "100",
+    "--seconds",
+    "60",
+    "--rate",
+    "100",
+    "--reset-topics",
+    "--broker-label",
+    "Redpanda v24.3.1 (Docker, single node)",
+    "--machine-label",
+    "cdb23a2727d3",
+    "--output",
+    "perf/kafka-results/measured"
+  ],
+  "binary_sha256": {
+    "/workspace/CANVision/build-kafka/canvision-bridge": "2d85e7ff0b3e60d7474078632ca907bb814b39c455d3c12f5c53749ef12b9565",
+    "/workspace/CANVision/fleet-monitor/fleet-monitor": "587c90f2a91dd2f750ef56d4332d0ef072af39127077b727379fc58a2fdb8d16"
+  },
+  "broker": "Redpanda v24.3.1 (Docker, single node)",
+  "cpu.max": "400000 100000",
+  "git_head": "242d971947ea287cca5c76dd2e23c23f3e28acb9",
+  "git_status": [],
+  "machine": "cdb23a2727d3",
+  "memory.max": "17179869184",
+  "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+  "source": "mock",
+  "uname": [
+    "Linux",
+    "cdb23a2727d3",
+    "6.18.64",
+    "#1 SMP Fri Nov 20 00:21:14 UTC 2026",
+    "x86_64",
+    ""
+  ]
+}

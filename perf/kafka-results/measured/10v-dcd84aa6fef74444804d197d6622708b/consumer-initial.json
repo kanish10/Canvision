@@ -1,0 +1,12 @@
+{
+  "consumer_lag": 0,
+  "duplicates": 0,
+  "lag_samples": 1,
+  "latency_samples": 0,
+  "max_consumer_lag": 0,
+  "processed": 0,
+  "received": 0,
+  "rejected": 0,
+  "sequence_gaps": 0,
+  "streams": []
+}
