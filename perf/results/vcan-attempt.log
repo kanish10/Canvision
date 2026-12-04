@@ -1,0 +1,10 @@
+2026-12-04T00:34:31+00:00
+Linux cdb23a2727d3 6.18.64 #1 SMP Fri Nov 20 00:21:14 UTC 2026 x86_64 GNU/Linux
+uid=1000(agent) gid=1000(agent) groups=1000(agent)
+/bin/bash: line 1: sudo: command not found
+RTNETLINK answers: Operation not permitted
+Cannot find device "vcan0"
+Device "vcan0" does not exist.
+ls: cannot access '/lib/modules': No such file or directory
+modprobe: FATAL: Module vcan not found in directory /lib/modules/6.18.64
+socket: Address family not supported by protocol

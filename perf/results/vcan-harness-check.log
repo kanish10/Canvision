@@ -1,0 +1,4 @@
+QStandardPaths: XDG_RUNTIME_DIR not set, defaulting to '/tmp/runtime-agent'
+SocketCAN: socket() failed for vcan0
+cannot open vcan0
+exit_status=1
