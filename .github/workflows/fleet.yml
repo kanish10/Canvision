@@ -44,3 +44,26 @@ jobs:
           cache-dependency-path: fleet-dashboard/package-lock.json
       - run: npm ci
       - run: npm run build
+
+  nav-validation:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: nav-validation
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -e '.[dev]'
+      - run: ruff check navval tests && ruff format --check navval tests
+      - run: pytest -q
+      - name: Gate demo (small matrix)
+        run: |
+          python -m navval run --releases releases/*.json --seeds 1-3 --drives 40 --out ci-results
+          python -m navval gate --db ci-results/nav.db --baseline v1-baseline --candidate v2-turn-costs
+          for bad in v3-flat-speed v4-guidance-units v5-no-restrictions; do
+            if python -m navval gate --db ci-results/nav.db --baseline v1-baseline --candidate "$bad"; then
+              echo "gate should have blocked $bad"; exit 1
+            fi
+          done
