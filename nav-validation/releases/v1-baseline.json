@@ -1,0 +1,10 @@
+{
+  "name": "v1-baseline",
+  "description": "Current release: per-class default speeds for untagged roads, turn restrictions enforced, uniform 3 s cost per intersection manoeuvre, manoeuvres announced 10 s ahead.",
+  "speed_profile": "class_defaults",
+  "respect_turn_restrictions": true,
+  "turn_cost_model": "uniform",
+  "uniform_turn_s": 3.0,
+  "announce_lead_s": 10.0,
+  "announce_units_bug": false
+}

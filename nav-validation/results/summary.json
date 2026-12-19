@@ -1,0 +1,210 @@
+{
+  "baseline": "v1-baseline",
+  "seeds": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "drives_per_run": 225,
+  "restriction_scenarios": 25,
+  "restrictions_in_map": 27,
+  "gps_fixes": 5189002,
+  "events": 139830,
+  "km": 26486.249608885704,
+  "gates": [
+    {
+      "candidate": "v2-turn-costs",
+      "passed": true,
+      "metrics": {
+        "eta_err_p50": {
+          "base_median": 6.124290943667164,
+          "base_mad": 0.8393850467835788,
+          "cand_median": 7.439558459760835,
+          "verdict": "warn"
+        },
+        "eta_err_p90": {
+          "base_median": 15.000987837505097,
+          "base_mad": 3.7927921681566303,
+          "cand_median": 16.445336792692643,
+          "verdict": "warn"
+        },
+        "regret_p50": {
+          "base_median": 3.328667675939201e-05,
+          "base_mad": 6.826389453706838e-06,
+          "cand_median": 1.6336438035668976e-05,
+          "verdict": "ok"
+        },
+        "regret_p90": {
+          "base_median": 2.0714469679123506,
+          "base_mad": 0.31072146349257324,
+          "cand_median": 1.2648532511881783,
+          "verdict": "ok"
+        },
+        "late_rate": {
+          "base_median": 0.0,
+          "base_mad": 0.0,
+          "cand_median": 0.0,
+          "verdict": "ok"
+        },
+        "illegal": {
+          "base_median": 0.0,
+          "base_mad": 0.0,
+          "cand_median": 0.0,
+          "verdict": "ok"
+        },
+        "unrouted": {
+          "base_median": 0.0,
+          "base_mad": 0.0,
+          "cand_median": 0.0,
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "candidate": "v3-flat-speed",
+      "passed": false,
+      "metrics": {
+        "eta_err_p50": {
+          "base_median": 6.124290943667164,
+          "base_mad": 0.8393850467835788,
+          "cand_median": 32.95306080797137,
+          "verdict": "regression"
+        },
+        "eta_err_p90": {
+          "base_median": 15.000987837505097,
+          "base_mad": 3.7927921681566303,
+          "cand_median": 49.859486550223465,
+          "verdict": "regression"
+        },
+        "regret_p50": {
+          "base_median": 3.328667675939201e-05,
+          "base_mad": 6.826389453706838e-06,
+          "cand_median": 1.7468608429894172,
+          "verdict": "regression"
+        },
+        "regret_p90": {
+          "base_median": 2.0714469679123506,
+          "base_mad": 0.31072146349257324,
+          "cand_median": 17.662154804850964,
+          "verdict": "regression"
+        },
+        "late_rate": {
+          "base_median": 0.0,
+          "base_mad": 0.0,
+          "cand_median": 0.0,
+          "verdict": "ok"
+        },
+        "illegal": {
+          "base_median": 0.0,
+          "base_mad": 0.0,
+          "cand_median": 0.0,
+          "verdict": "ok"
+        },
+        "unrouted": {
+          "base_median": 0.0,
+          "base_mad": 0.0,
+          "cand_median": 0.0,
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "candidate": "v4-guidance-units",
+      "passed": false,
+      "metrics": {
+        "eta_err_p50": {
+          "base_median": 6.124290943667164,
+          "base_mad": 0.8393850467835788,
+          "cand_median": 6.124290943667164,
+          "verdict": "ok"
+        },
+        "eta_err_p90": {
+          "base_median": 15.000987837505097,
+          "base_mad": 3.7927921681566303,
+          "cand_median": 15.000987837505097,
+          "verdict": "ok"
+        },
+        "regret_p50": {
+          "base_median": 3.328667675939201e-05,
+          "base_mad": 6.826389453706838e-06,
+          "cand_median": 3.328667675939201e-05,
+          "verdict": "ok"
+        },
+        "regret_p90": {
+          "base_median": 2.0714469679123506,
+          "base_mad": 0.31072146349257324,
+          "cand_median": 2.0714469679123506,
+          "verdict": "ok"
+        },
+        "late_rate": {
+          "base_median": 0.0,
+          "base_mad": 0.0,
+          "cand_median": 56.910078455039226,
+          "verdict": "regression"
+        },
+        "illegal": {
+          "base_median": 0.0,
+          "base_mad": 0.0,
+          "cand_median": 0.0,
+          "verdict": "ok"
+        },
+        "unrouted": {
+          "base_median": 0.0,
+          "base_mad": 0.0,
+          "cand_median": 0.0,
+          "verdict": "ok"
+        }
+      }
+    },
+    {
+      "candidate": "v5-no-restrictions",
+      "passed": false,
+      "metrics": {
+        "eta_err_p50": {
+          "base_median": 6.124290943667164,
+          "base_mad": 0.8393850467835788,
+          "cand_median": 6.124290943667164,
+          "verdict": "ok"
+        },
+        "eta_err_p90": {
+          "base_median": 15.000987837505097,
+          "base_mad": 3.7927921681566303,
+          "cand_median": 15.000987837505097,
+          "verdict": "ok"
+        },
+        "regret_p50": {
+          "base_median": 3.328667675939201e-05,
+          "base_mad": 6.826389453706838e-06,
+          "cand_median": 3.2834988006325005e-05,
+          "verdict": "ok"
+        },
+        "regret_p90": {
+          "base_median": 2.0714469679123506,
+          "base_mad": 0.31072146349257324,
+          "cand_median": 2.0714469679123506,
+          "verdict": "ok"
+        },
+        "late_rate": {
+          "base_median": 0.0,
+          "base_mad": 0.0,
+          "cand_median": 0.0,
+          "verdict": "ok"
+        },
+        "illegal": {
+          "base_median": 0.0,
+          "base_mad": 0.0,
+          "cand_median": 31.0,
+          "verdict": "regression"
+        },
+        "unrouted": {
+          "base_median": 0.0,
+          "base_mad": 0.0,
+          "cand_median": 0.0,
+          "verdict": "ok"
+        }
+      }
+    }
+  ]
+}

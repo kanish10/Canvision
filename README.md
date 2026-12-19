@@ -26,6 +26,11 @@ Docker Compose stack, tests, and measured mock-fleet results, see
 [Kafka fleet telemetry](FLEET.md). Kafka support is disabled by default; the Qt
 build below remains available.
 
+For the navigation release gate (OpenStreetMap routing, simulated fleet drives,
+SQL metrics over telemetry, and a noise-aware pass/fail gate that caught three
+injected navigation bugs), see [nav-validation](nav-validation/README.md) and its
+[results](nav-validation/results/REPORT.md).
+
 ```bash
 # Ubuntu 22.04+ / Debian
 sudo apt update

@@ -1,0 +1,36 @@
+v2-turn-costs vs v1-baseline over seeds [1, 2, 3, 4, 5]: PASS
+  ETA error, median trip                        6.12 ->      7.44 %     (baseline MAD 0.84)  review: worse on 5/5 days, within noise
+  ETA error, 90th pct trip                     15.00 ->     16.45 %     (baseline MAD 3.79)  review: worse on 5/5 days, within noise
+  Slower than best route, median trip           0.00 ->      0.00 %     (baseline MAD 0.00)  ok
+  Slower than best route, 90th pct trip         2.07 ->      1.26 %     (baseline MAD 0.31)  ok
+  Instructions with < 6 s warning               0.00 ->      0.00 %     (baseline MAD 0.00)  ok
+  Turn-restriction violations                   0.00 ->      0.00 count (baseline MAD 0.00)  ok
+  Trips with no route                           0.00 ->      0.00 count (baseline MAD 0.00)  ok
+exit=0
+v3-flat-speed vs v1-baseline over seeds [1, 2, 3, 4, 5]: FAIL
+  ETA error, median trip                        6.12 ->     32.95 %     (baseline MAD 0.84)  REGRESSION
+  ETA error, 90th pct trip                     15.00 ->     49.86 %     (baseline MAD 3.79)  REGRESSION
+  Slower than best route, median trip           0.00 ->      1.75 %     (baseline MAD 0.00)  REGRESSION
+  Slower than best route, 90th pct trip         2.07 ->     17.66 %     (baseline MAD 0.31)  REGRESSION
+  Instructions with < 6 s warning               0.00 ->      0.00 %     (baseline MAD 0.00)  ok
+  Turn-restriction violations                   0.00 ->      0.00 count (baseline MAD 0.00)  ok
+  Trips with no route                           0.00 ->      0.00 count (baseline MAD 0.00)  ok
+exit=1
+v4-guidance-units vs v1-baseline over seeds [1, 2, 3, 4, 5]: FAIL
+  ETA error, median trip                        6.12 ->      6.12 %     (baseline MAD 0.84)  ok
+  ETA error, 90th pct trip                     15.00 ->     15.00 %     (baseline MAD 3.79)  ok
+  Slower than best route, median trip           0.00 ->      0.00 %     (baseline MAD 0.00)  ok
+  Slower than best route, 90th pct trip         2.07 ->      2.07 %     (baseline MAD 0.31)  ok
+  Instructions with < 6 s warning               0.00 ->     56.91 %     (baseline MAD 0.00)  REGRESSION
+  Turn-restriction violations                   0.00 ->      0.00 count (baseline MAD 0.00)  ok
+  Trips with no route                           0.00 ->      0.00 count (baseline MAD 0.00)  ok
+exit=1
+v5-no-restrictions vs v1-baseline over seeds [1, 2, 3, 4, 5]: FAIL
+  ETA error, median trip                        6.12 ->      6.12 %     (baseline MAD 0.84)  ok
+  ETA error, 90th pct trip                     15.00 ->     15.00 %     (baseline MAD 3.79)  ok
+  Slower than best route, median trip           0.00 ->      0.00 %     (baseline MAD 0.00)  ok
+  Slower than best route, 90th pct trip         2.07 ->      2.07 %     (baseline MAD 0.31)  ok
+  Instructions with < 6 s warning               0.00 ->      0.00 %     (baseline MAD 0.00)  ok
+  Turn-restriction violations                   0.00 ->     31.00 count (baseline MAD 0.00)  REGRESSION
+  Trips with no route                           0.00 ->      0.00 count (baseline MAD 0.00)  ok
+exit=1

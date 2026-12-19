@@ -16,3 +16,6 @@ CMakeCache.txt
 CMakeFiles/
 cmake_install.cmake
 Makefile
+nav-validation/results/nav.db*
+nav-validation/results/telemetry/
+nav-validation/**/*.egg-info/
