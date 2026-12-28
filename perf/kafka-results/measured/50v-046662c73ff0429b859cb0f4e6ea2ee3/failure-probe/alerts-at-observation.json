@@ -1,0 +1,20 @@
+[
+  {
+    "created_timestamp_ns": 1796365731887388034,
+    "id": "08bfdc5cab4333e3da0e0b8db7a23b911ca94b96bddf143c118fbb797b5f4c58",
+    "kind": "silent",
+    "last_seen_timestamp_ns": 1796365729807603306,
+    "message": "vehicle silent for over 2 seconds",
+    "trigger_timestamp_ns": 1796365731807603306,
+    "vehicle_id": "victim"
+  },
+  {
+    "created_timestamp_ns": 1796365731113946526,
+    "id": "1da756a8636109fd55fbe834bc2af503c512d7fa8fcc291f1eaab4705c8f0503",
+    "kind": "rate_drop",
+    "last_seen_timestamp_ns": 1796365729807603306,
+    "message": "frame rate 0/s fell by more than half of baseline 100/s",
+    "trigger_timestamp_ns": 1796365731000000000,
+    "vehicle_id": "victim"
+  }
+]

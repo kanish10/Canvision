@@ -1,0 +1,102 @@
+-- The CXX compiler identification is GNU 14.2.0
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Qt6 not found — using Qt5
+-- Configuring done (0.3s)
+-- Generating done (0.1s)
+-- Build files have been written to: /workspace/CANVision/build
+-- Qt6 not found — using Qt5
+-- Configuring done (0.0s)
+-- Generating done (0.0s)
+-- Build files have been written to: /workspace/CANVision/build
+[  0%] Built target CANVisionPerf_autogen_timestamp_deps
+[  0%] Built target CANVision_autogen_timestamp_deps
+[  3%] Automatic MOC and UIC for target CANVisionPerf
+[  6%] Automatic MOC and UIC for target CANVision
+[  6%] Built target CANVision_autogen
+[  6%] Built target CANVisionPerf_autogen
+[ 10%] Building CXX object CMakeFiles/CANVision.dir/src/main.cpp.o
+[ 13%] Building CXX object CMakeFiles/CANVision.dir/CANVision_autogen/mocs_compilation.cpp.o
+[ 16%] Building CXX object CMakeFiles/CANVision.dir/src/core/socketcan_interface.cpp.o
+[ 20%] Building CXX object CMakeFiles/CANVisionPerf.dir/CANVisionPerf_autogen/mocs_compilation.cpp.o
+[ 23%] Building CXX object CMakeFiles/CANVision.dir/src/core/mock_can_interface.cpp.o
+[ 26%] Building CXX object CMakeFiles/CANVision.dir/src/core/signal_database.cpp.o
+[ 30%] Building CXX object CMakeFiles/CANVision.dir/src/analysis/feature_extractor.cpp.o
+[ 33%] Building CXX object CMakeFiles/CANVision.dir/src/analysis/kmeans.cpp.o
+[ 36%] Building CXX object CMakeFiles/CANVision.dir/src/fuzz/fuzzer.cpp.o
+[ 40%] Building CXX object CMakeFiles/CANVision.dir/src/gui/mainwindow.cpp.o
+[ 43%] Building CXX object CMakeFiles/CANVisionPerf.dir/perf/measure.cpp.o
+[ 46%] Building CXX object CMakeFiles/CANVision.dir/src/gui/message_table.cpp.o
+[ 50%] Building CXX object CMakeFiles/CANVision.dir/src/gui/signal_plot.cpp.o
+[ 53%] Building CXX object CMakeFiles/CANVision.dir/src/gui/cluster_view.cpp.o
+[ 56%] Building CXX object CMakeFiles/CANVisionPerf.dir/src/core/socketcan_interface.cpp.o
+[ 60%] Building CXX object CMakeFiles/CANVisionPerf.dir/src/core/mock_can_interface.cpp.o
+[ 63%] Building CXX object CMakeFiles/CANVisionPerf.dir/src/core/signal_database.cpp.o
+[ 66%] Building CXX object CMakeFiles/CANVisionPerf.dir/src/analysis/feature_extractor.cpp.o
+[ 70%] Building CXX object CMakeFiles/CANVisionPerf.dir/src/analysis/kmeans.cpp.o
+[ 73%] Building CXX object CMakeFiles/CANVisionPerf.dir/src/fuzz/fuzzer.cpp.o
+[ 76%] Building CXX object CMakeFiles/CANVisionPerf.dir/src/gui/mainwindow.cpp.o
+[ 80%] Linking CXX executable CANVision
+[ 83%] Building CXX object CMakeFiles/CANVisionPerf.dir/src/gui/message_table.cpp.o
+[ 86%] Built target CANVision
+[ 90%] Building CXX object CMakeFiles/CANVisionPerf.dir/src/gui/signal_plot.cpp.o
+[ 93%] Building CXX object CMakeFiles/CANVisionPerf.dir/src/gui/cluster_view.cpp.o
+[ 96%] Linking CXX executable CANVisionPerf
+[100%] Built target CANVisionPerf
+[  0%] Built target CANVisionPerf_autogen_timestamp_deps
+[  0%] Built target CANVision_autogen_timestamp_deps
+[  3%] Automatic MOC and UIC for target CANVision
+[  6%] Automatic MOC and UIC for target CANVisionPerf
+[  6%] Built target CANVision_autogen
+[  6%] Built target CANVisionPerf_autogen
+[ 10%] Building CXX object CMakeFiles/CANVision.dir/CANVision_autogen/mocs_compilation.cpp.o
+[ 13%] Building CXX object CMakeFiles/CANVision.dir/src/main.cpp.o
+[ 16%] Building CXX object CMakeFiles/CANVision.dir/src/gui/mainwindow.cpp.o
+[ 20%] Building CXX object CMakeFiles/CANVisionPerf.dir/CANVisionPerf_autogen/mocs_compilation.cpp.o
+[ 23%] Building CXX object CMakeFiles/CANVisionPerf.dir/perf/measure.cpp.o
+[ 26%] Building CXX object CMakeFiles/CANVisionPerf.dir/src/gui/mainwindow.cpp.o
+[ 30%] Linking CXX executable CANVision
+[ 63%] Built target CANVision
+[ 66%] Linking CXX executable CANVisionPerf
+[100%] Built target CANVisionPerf
+-- Qt6 not found — using Qt5
+-- Configuring done (0.0s)
+-- Generating done (0.0s)
+-- Build files have been written to: /workspace/CANVision/build
+[  0%] Built target CANVision_autogen_timestamp_deps
+[  0%] Built target CANVisionPerf_autogen_timestamp_deps
+[  3%] Automatic MOC and UIC for target CANVision
+[  6%] Automatic MOC and UIC for target CANVisionPerf
+[  6%] Built target CANVision_autogen
+[  6%] Built target CANVisionPerf_autogen
+[ 10%] Building CXX object CMakeFiles/CANVision.dir/src/analysis/feature_extractor.cpp.o
+[ 13%] Building CXX object CMakeFiles/CANVision.dir/CANVision_autogen/mocs_compilation.cpp.o
+[ 16%] Building CXX object CMakeFiles/CANVision.dir/src/analysis/kmeans.cpp.o
+[ 20%] Building CXX object CMakeFiles/CANVisionPerf.dir/CANVisionPerf_autogen/mocs_compilation.cpp.o
+[ 23%] Building CXX object CMakeFiles/CANVision.dir/src/core/mock_can_interface.cpp.o
+[ 26%] Building CXX object CMakeFiles/CANVision.dir/src/core/signal_database.cpp.o
+[ 30%] Building CXX object CMakeFiles/CANVision.dir/src/core/socketcan_interface.cpp.o
+[ 33%] Building CXX object CMakeFiles/CANVision.dir/src/fuzz/fuzzer.cpp.o
+[ 36%] Building CXX object CMakeFiles/CANVision.dir/src/gui/cluster_view.cpp.o
+[ 40%] Building CXX object CMakeFiles/CANVision.dir/src/gui/mainwindow.cpp.o
+[ 43%] Building CXX object CMakeFiles/CANVision.dir/src/gui/message_table.cpp.o
+[ 46%] Building CXX object CMakeFiles/CANVisionPerf.dir/perf/measure.cpp.o
+[ 50%] Building CXX object CMakeFiles/CANVision.dir/src/gui/signal_plot.cpp.o
+[ 53%] Building CXX object CMakeFiles/CANVision.dir/src/main.cpp.o
+[ 56%] Building CXX object CMakeFiles/CANVisionPerf.dir/src/analysis/feature_extractor.cpp.o
+[ 60%] Building CXX object CMakeFiles/CANVisionPerf.dir/src/analysis/kmeans.cpp.o
+[ 63%] Building CXX object CMakeFiles/CANVisionPerf.dir/src/core/mock_can_interface.cpp.o
+[ 66%] Building CXX object CMakeFiles/CANVisionPerf.dir/src/core/signal_database.cpp.o
+[ 70%] Building CXX object CMakeFiles/CANVisionPerf.dir/src/core/socketcan_interface.cpp.o
+[ 73%] Building CXX object CMakeFiles/CANVisionPerf.dir/src/fuzz/fuzzer.cpp.o
+[ 76%] Linking CXX executable CANVision
+[ 80%] Building CXX object CMakeFiles/CANVisionPerf.dir/src/gui/cluster_view.cpp.o
+[ 83%] Building CXX object CMakeFiles/CANVisionPerf.dir/src/gui/mainwindow.cpp.o
+[ 86%] Built target CANVision
+[ 90%] Building CXX object CMakeFiles/CANVisionPerf.dir/src/gui/message_table.cpp.o
+[ 93%] Building CXX object CMakeFiles/CANVisionPerf.dir/src/gui/signal_plot.cpp.o
+[ 96%] Linking CXX executable CANVisionPerf
+[100%] Built target CANVisionPerf

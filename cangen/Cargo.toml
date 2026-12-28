@@ -1,0 +1,15 @@
+[package]
+name = "cangen"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.80"
+description = "Checks CAN interface definitions (DBC) and generates dependency-free embedded C from them"
+license = "MIT"
+
+[dependencies]
+
+[lints.rust]
+unsafe_code = "forbid"
+
+[lints.clippy]
+all = { level = "deny", priority = -1 }

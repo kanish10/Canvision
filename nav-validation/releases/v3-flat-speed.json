@@ -1,0 +1,10 @@
+{
+  "name": "v3-flat-speed",
+  "description": "INJECTED REGRESSION: a refactor drops the per-class speed table, so every road without a maxspeed tag is assumed to be 50 km/h.",
+  "speed_profile": "flat50",
+  "respect_turn_restrictions": true,
+  "turn_cost_model": "uniform",
+  "uniform_turn_s": 3.0,
+  "announce_lead_s": 10.0,
+  "announce_units_bug": false
+}

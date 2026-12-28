@@ -1,0 +1,502 @@
+[
+  {
+    "baseline_frames_per_second": 100,
+    "frames_per_second": 100,
+    "last_seen_timestamp_ns": 1796365731929984975,
+    "last_sequence": 520,
+    "session_id": "50v-046662c73ff0429b859cb0f4e6ea2ee3-failure-probe",
+    "speed": 69.32,
+    "status": "healthy",
+    "vehicle_id": "fleet-1"
+  },
+  {
+    "baseline_frames_per_second": 100,
+    "frames_per_second": 100,
+    "last_seen_timestamp_ns": 1796365731931227174,
+    "last_sequence": 520,
+    "session_id": "50v-046662c73ff0429b859cb0f4e6ea2ee3-failure-probe",
+    "speed": 68.91,
+    "status": "healthy",
+    "vehicle_id": "fleet-10"
+  },
+  {
+    "baseline_frames_per_second": 100,
+    "frames_per_second": 99,
+    "last_seen_timestamp_ns": 1796365731917400977,
+    "last_sequence": 514,
+    "session_id": "50v-046662c73ff0429b859cb0f4e6ea2ee3-failure-probe",
+    "speed": 68.31,
+    "status": "healthy",
+    "vehicle_id": "fleet-11"
+  },
+  {
+    "baseline_frames_per_second": 100,
+    "frames_per_second": 100,
+    "last_seen_timestamp_ns": 1796365731931210768,
+    "last_sequence": 515,
+    "session_id": "50v-046662c73ff0429b859cb0f4e6ea2ee3-failure-probe",
+    "speed": 68.72,
+    "status": "healthy",
+    "vehicle_id": "fleet-12"
+  },
+  {
+    "baseline_frames_per_second": 100,
+    "frames_per_second": 100,
+    "last_seen_timestamp_ns": 1796365731931113859,
+    "last_sequence": 516,
+    "session_id": "50v-046662c73ff0429b859cb0f4e6ea2ee3-failure-probe",
+    "speed": 68.6,
+    "status": "healthy",
+    "vehicle_id": "fleet-13"
+  },
+  {
+    "baseline_frames_per_second": 100,
+    "frames_per_second": 100,
+    "last_seen_timestamp_ns": 1796365731930263081,
+    "last_sequence": 517,
+    "session_id": "50v-046662c73ff0429b859cb0f4e6ea2ee3-failure-probe",
+    "speed": 68.72,
+    "status": "healthy",
+    "vehicle_id": "fleet-14"
+  },
+  {
+    "baseline_frames_per_second": 100,
+    "frames_per_second": 100,
+    "last_seen_timestamp_ns": 1796365731931068886,
+    "last_sequence": 519,
+    "session_id": "50v-046662c73ff0429b859cb0f4e6ea2ee3-failure-probe",
+    "speed": 69.04,
+    "status": "healthy",
+    "vehicle_id": "fleet-15"
+  },
+  {
+    "baseline_frames_per_second": 100,
+    "frames_per_second": 100,
+    "last_seen_timestamp_ns": 1796365731931372228,
+    "last_sequence": 515,
+    "session_id": "50v-046662c73ff0429b859cb0f4e6ea2ee3-failure-probe",
+    "speed": 69.25,
+    "status": "healthy",
+    "vehicle_id": "fleet-16"
+  },
+  {
+    "baseline_frames_per_second": 100,
+    "frames_per_second": 100,
+    "last_seen_timestamp_ns": 1796365731929975417,
+    "last_sequence": 519,
+    "session_id": "50v-046662c73ff0429b859cb0f4e6ea2ee3-failure-probe",
+    "speed": 68.51,
+    "status": "healthy",
+    "vehicle_id": "fleet-17"
+  },
+  {
+    "baseline_frames_per_second": 100,
+    "frames_per_second": 100,
+    "last_seen_timestamp_ns": 1796365731917515672,
+    "last_sequence": 516,
+    "session_id": "50v-046662c73ff0429b859cb0f4e6ea2ee3-failure-probe",
+    "speed": 68.51,
+    "status": "healthy",
+    "vehicle_id": "fleet-18"
+  },
+  {
+    "baseline_frames_per_second": 100,
+    "frames_per_second": 100,
+    "last_seen_timestamp_ns": 1796365731930864360,
+    "last_sequence": 516,
+    "session_id": "50v-046662c73ff0429b859cb0f4e6ea2ee3-failure-probe",
+    "speed": 68.91,
+    "status": "healthy",
+    "vehicle_id": "fleet-19"
+  },
+  {
+    "baseline_frames_per_second": 100,
+    "frames_per_second": 100,
+    "last_seen_timestamp_ns": 1796365731930456385,
+    "last_sequence": 516,
+    "session_id": "50v-046662c73ff0429b859cb0f4e6ea2ee3-failure-probe",
+    "speed": 68.57,
+    "status": "healthy",
+    "vehicle_id": "fleet-2"
+  },
+  {
+    "baseline_frames_per_second": 100,
+    "frames_per_second": 100,
+    "last_seen_timestamp_ns": 1796365731930393052,
+    "last_sequence": 519,
+    "session_id": "50v-046662c73ff0429b859cb0f4e6ea2ee3-failure-probe",
+    "speed": 68.9,
+    "status": "healthy",
+    "vehicle_id": "fleet-20"
+  },
+  {
+    "baseline_frames_per_second": 100,
+    "frames_per_second": 100,
+    "last_seen_timestamp_ns": 1796365731930474773,
+    "last_sequence": 518,
+    "session_id": "50v-046662c73ff0429b859cb0f4e6ea2ee3-failure-probe",
+    "speed": 69.06,
+    "status": "healthy",
+    "vehicle_id": "fleet-21"
+  },
+  {
+    "baseline_frames_per_second": 100,
+    "frames_per_second": 100,
+    "last_seen_timestamp_ns": 1796365731931060127,
+    "last_sequence": 519,
+    "session_id": "50v-046662c73ff0429b859cb0f4e6ea2ee3-failure-probe",
+    "speed": 68.77,
+    "status": "healthy",
+    "vehicle_id": "fleet-22"
+  },
+  {
+    "baseline_frames_per_second": 100,
+    "frames_per_second": 100,
+    "last_seen_timestamp_ns": 1796365731931399183,
+    "last_sequence": 520,
+    "session_id": "50v-046662c73ff0429b859cb0f4e6ea2ee3-failure-probe",
+    "speed": 68.78,
+    "status": "healthy",
+    "vehicle_id": "fleet-23"
+  },
+  {
+    "baseline_frames_per_second": 100,
+    "frames_per_second": 100,
+    "last_seen_timestamp_ns": 1796365731917451351,
+    "last_sequence": 516,
+    "session_id": "50v-046662c73ff0429b859cb0f4e6ea2ee3-failure-probe",
+    "speed": 68.9,
+    "status": "healthy",
+    "vehicle_id": "fleet-24"
+  },
+  {
+    "baseline_frames_per_second": 100,
+    "frames_per_second": 100,
+    "last_seen_timestamp_ns": 1796365731931218923,
+    "last_sequence": 519,
+    "session_id": "50v-046662c73ff0429b859cb0f4e6ea2ee3-failure-probe",
+    "speed": 68.77,
+    "status": "healthy",
+    "vehicle_id": "fleet-25"
+  },
+  {
+    "baseline_frames_per_second": 100,
+    "frames_per_second": 99,
+    "last_seen_timestamp_ns": 1796365731917411402,
+    "last_sequence": 514,
+    "session_id": "50v-046662c73ff0429b859cb0f4e6ea2ee3-failure-probe",
+    "speed": 68.57,
+    "status": "healthy",
+    "vehicle_id": "fleet-26"
+  },
+  {
+    "baseline_frames_per_second": 100,
+    "frames_per_second": 100,
+    "last_seen_timestamp_ns": 1796365731930889332,
+    "last_sequence": 521,
+    "session_id": "50v-046662c73ff0429b859cb0f4e6ea2ee3-failure-probe",
+    "speed": 68.77,
+    "status": "healthy",
+    "vehicle_id": "fleet-27"
+  },
+  {
+    "baseline_frames_per_second": 100,
+    "frames_per_second": 99,
+    "last_seen_timestamp_ns": 1796365731931363357,
+    "last_sequence": 517,
+    "session_id": "50v-046662c73ff0429b859cb0f4e6ea2ee3-failure-probe",
+    "speed": 68.71,
+    "status": "healthy",
+    "vehicle_id": "fleet-28"
+  },
+  {
+    "baseline_frames_per_second": 100,
+    "frames_per_second": 100,
+    "last_seen_timestamp_ns": 1796365731930004743,
+    "last_sequence": 518,
+    "session_id": "50v-046662c73ff0429b859cb0f4e6ea2ee3-failure-probe",
+    "speed": 68.97,
+    "status": "healthy",
+    "vehicle_id": "fleet-29"
+  },
+  {
+    "baseline_frames_per_second": 100,
+    "frames_per_second": 100,
+    "last_seen_timestamp_ns": 1796365731930044461,
+    "last_sequence": 516,
+    "session_id": "50v-046662c73ff0429b859cb0f4e6ea2ee3-failure-probe",
+    "speed": 68.73,
+    "status": "healthy",
+    "vehicle_id": "fleet-3"
+  },
+  {
+    "baseline_frames_per_second": 100,
+    "frames_per_second": 99,
+    "last_seen_timestamp_ns": 1796365731917421116,
+    "last_sequence": 512,
+    "session_id": "50v-046662c73ff0429b859cb0f4e6ea2ee3-failure-probe",
+    "speed": 68.72,
+    "status": "healthy",
+    "vehicle_id": "fleet-30"
+  },
+  {
+    "baseline_frames_per_second": 100,
+    "frames_per_second": 100,
+    "last_seen_timestamp_ns": 1796365731930880757,
+    "last_sequence": 521,
+    "session_id": "50v-046662c73ff0429b859cb0f4e6ea2ee3-failure-probe",
+    "speed": 69.04,
+    "status": "healthy",
+    "vehicle_id": "fleet-31"
+  },
+  {
+    "baseline_frames_per_second": 100,
+    "frames_per_second": 99,
+    "last_seen_timestamp_ns": 1796365731917466553,
+    "last_sequence": 516,
+    "session_id": "50v-046662c73ff0429b859cb0f4e6ea2ee3-failure-probe",
+    "speed": 68.64,
+    "status": "healthy",
+    "vehicle_id": "fleet-32"
+  },
+  {
+    "baseline_frames_per_second": 100,
+    "frames_per_second": 100,
+    "last_seen_timestamp_ns": 1796365731930855501,
+    "last_sequence": 516,
+    "session_id": "50v-046662c73ff0429b859cb0f4e6ea2ee3-failure-probe",
+    "speed": 68.85,
+    "status": "healthy",
+    "vehicle_id": "fleet-33"
+  },
+  {
+    "baseline_frames_per_second": 100,
+    "frames_per_second": 100,
+    "last_seen_timestamp_ns": 1796365731930014528,
+    "last_sequence": 518,
+    "session_id": "50v-046662c73ff0429b859cb0f4e6ea2ee3-failure-probe",
+    "speed": 69.24,
+    "status": "healthy",
+    "vehicle_id": "fleet-34"
+  },
+  {
+    "baseline_frames_per_second": 100,
+    "frames_per_second": 100,
+    "last_seen_timestamp_ns": 1796365731930283077,
+    "last_sequence": 519,
+    "session_id": "50v-046662c73ff0429b859cb0f4e6ea2ee3-failure-probe",
+    "speed": 69.44,
+    "status": "healthy",
+    "vehicle_id": "fleet-35"
+  },
+  {
+    "baseline_frames_per_second": 100,
+    "frames_per_second": 100,
+    "last_seen_timestamp_ns": 1796365731929994384,
+    "last_sequence": 519,
+    "session_id": "50v-046662c73ff0429b859cb0f4e6ea2ee3-failure-probe",
+    "speed": 69.44,
+    "status": "healthy",
+    "vehicle_id": "fleet-36"
+  },
+  {
+    "baseline_frames_per_second": 100,
+    "frames_per_second": 100,
+    "last_seen_timestamp_ns": 1796365731931380931,
+    "last_sequence": 520,
+    "session_id": "50v-046662c73ff0429b859cb0f4e6ea2ee3-failure-probe",
+    "speed": 68.77,
+    "status": "healthy",
+    "vehicle_id": "fleet-37"
+  },
+  {
+    "baseline_frames_per_second": 100,
+    "frames_per_second": 100,
+    "last_seen_timestamp_ns": 1796365731930872614,
+    "last_sequence": 521,
+    "session_id": "50v-046662c73ff0429b859cb0f4e6ea2ee3-failure-probe",
+    "speed": 68.77,
+    "status": "healthy",
+    "vehicle_id": "fleet-38"
+  },
+  {
+    "baseline_frames_per_second": 100,
+    "frames_per_second": 100,
+    "last_seen_timestamp_ns": 1796365731917435558,
+    "last_sequence": 516,
+    "session_id": "50v-046662c73ff0429b859cb0f4e6ea2ee3-failure-probe",
+    "speed": 68.64,
+    "status": "healthy",
+    "vehicle_id": "fleet-39"
+  },
+  {
+    "baseline_frames_per_second": 100,
+    "frames_per_second": 100,
+    "last_seen_timestamp_ns": 1796365731930587266,
+    "last_sequence": 519,
+    "session_id": "50v-046662c73ff0429b859cb0f4e6ea2ee3-failure-probe",
+    "speed": 69.04,
+    "status": "healthy",
+    "vehicle_id": "fleet-4"
+  },
+  {
+    "baseline_frames_per_second": 100,
+    "frames_per_second": 100,
+    "last_seen_timestamp_ns": 1796365731930466393,
+    "last_sequence": 518,
+    "session_id": "50v-046662c73ff0429b859cb0f4e6ea2ee3-failure-probe",
+    "speed": 68.79,
+    "status": "healthy",
+    "vehicle_id": "fleet-40"
+  },
+  {
+    "baseline_frames_per_second": 100,
+    "frames_per_second": 100,
+    "last_seen_timestamp_ns": 1796365731930401298,
+    "last_sequence": 520,
+    "session_id": "50v-046662c73ff0429b859cb0f4e6ea2ee3-failure-probe",
+    "speed": 69.44,
+    "status": "healthy",
+    "vehicle_id": "fleet-41"
+  },
+  {
+    "baseline_frames_per_second": 100,
+    "frames_per_second": 100,
+    "last_seen_timestamp_ns": 1796365731931390243,
+    "last_sequence": 520,
+    "session_id": "50v-046662c73ff0429b859cb0f4e6ea2ee3-failure-probe",
+    "speed": 68.77,
+    "status": "healthy",
+    "vehicle_id": "fleet-42"
+  },
+  {
+    "baseline_frames_per_second": 100,
+    "frames_per_second": 100,
+    "last_seen_timestamp_ns": 1796365731930024061,
+    "last_sequence": 516,
+    "session_id": "50v-046662c73ff0429b859cb0f4e6ea2ee3-failure-probe",
+    "speed": 68.91,
+    "status": "healthy",
+    "vehicle_id": "fleet-43"
+  },
+  {
+    "baseline_frames_per_second": 100,
+    "frames_per_second": 100,
+    "last_seen_timestamp_ns": 1796365731930596124,
+    "last_sequence": 519,
+    "session_id": "50v-046662c73ff0429b859cb0f4e6ea2ee3-failure-probe",
+    "speed": 69.44,
+    "status": "healthy",
+    "vehicle_id": "fleet-44"
+  },
+  {
+    "baseline_frames_per_second": 100,
+    "frames_per_second": 100,
+    "last_seen_timestamp_ns": 1796365731930974692,
+    "last_sequence": 519,
+    "session_id": "50v-046662c73ff0429b859cb0f4e6ea2ee3-failure-probe",
+    "speed": 69.43,
+    "status": "healthy",
+    "vehicle_id": "fleet-45"
+  },
+  {
+    "baseline_frames_per_second": 101,
+    "frames_per_second": 101,
+    "last_seen_timestamp_ns": 1796365731931201367,
+    "last_sequence": 517,
+    "session_id": "50v-046662c73ff0429b859cb0f4e6ea2ee3-failure-probe",
+    "speed": 69.37,
+    "status": "healthy",
+    "vehicle_id": "fleet-46"
+  },
+  {
+    "baseline_frames_per_second": 100,
+    "frames_per_second": 100,
+    "last_seen_timestamp_ns": 1796365731930965954,
+    "last_sequence": 515,
+    "session_id": "50v-046662c73ff0429b859cb0f4e6ea2ee3-failure-probe",
+    "speed": 69,
+    "status": "healthy",
+    "vehicle_id": "fleet-47"
+  },
+  {
+    "baseline_frames_per_second": 100,
+    "frames_per_second": 100,
+    "last_seen_timestamp_ns": 1796365731931077196,
+    "last_sequence": 519,
+    "session_id": "50v-046662c73ff0429b859cb0f4e6ea2ee3-failure-probe",
+    "speed": 68.91,
+    "status": "healthy",
+    "vehicle_id": "fleet-48"
+  },
+  {
+    "baseline_frames_per_second": 100,
+    "frames_per_second": 100,
+    "last_seen_timestamp_ns": 1796365731930273466,
+    "last_sequence": 519,
+    "session_id": "50v-046662c73ff0429b859cb0f4e6ea2ee3-failure-probe",
+    "speed": 69.19,
+    "status": "healthy",
+    "vehicle_id": "fleet-49"
+  },
+  {
+    "baseline_frames_per_second": 100,
+    "frames_per_second": 100,
+    "last_seen_timestamp_ns": 1796365731917481764,
+    "last_sequence": 517,
+    "session_id": "50v-046662c73ff0429b859cb0f4e6ea2ee3-failure-probe",
+    "speed": 68.77,
+    "status": "healthy",
+    "vehicle_id": "fleet-5"
+  },
+  {
+    "baseline_frames_per_second": 101,
+    "frames_per_second": 100,
+    "last_seen_timestamp_ns": 1796365731930604548,
+    "last_sequence": 519,
+    "session_id": "50v-046662c73ff0429b859cb0f4e6ea2ee3-failure-probe",
+    "speed": 68.92,
+    "status": "healthy",
+    "vehicle_id": "fleet-6"
+  },
+  {
+    "baseline_frames_per_second": 100,
+    "frames_per_second": 100,
+    "last_seen_timestamp_ns": 1796365731917498389,
+    "last_sequence": 517,
+    "session_id": "50v-046662c73ff0429b859cb0f4e6ea2ee3-failure-probe",
+    "speed": 69.06,
+    "status": "healthy",
+    "vehicle_id": "fleet-7"
+  },
+  {
+    "baseline_frames_per_second": 100,
+    "frames_per_second": 100,
+    "last_seen_timestamp_ns": 1796365731930034068,
+    "last_sequence": 518,
+    "session_id": "50v-046662c73ff0429b859cb0f4e6ea2ee3-failure-probe",
+    "speed": 68.97,
+    "status": "healthy",
+    "vehicle_id": "fleet-8"
+  },
+  {
+    "baseline_frames_per_second": 100,
+    "frames_per_second": 100,
+    "last_seen_timestamp_ns": 1796365731930292121,
+    "last_sequence": 519,
+    "session_id": "50v-046662c73ff0429b859cb0f4e6ea2ee3-failure-probe",
+    "speed": 68.64,
+    "status": "healthy",
+    "vehicle_id": "fleet-9"
+  },
+  {
+    "baseline_frames_per_second": 100,
+    "frames_per_second": 0,
+    "last_seen_timestamp_ns": 1796365729807603306,
+    "last_sequence": 310,
+    "session_id": "50v-046662c73ff0429b859cb0f4e6ea2ee3-failure-probe",
+    "speed": 40.77,
+    "status": "silent",
+    "vehicle_id": "victim"
+  }
+]

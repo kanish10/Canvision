@@ -1,0 +1,10 @@
+{
+  "name": "v4-guidance-units",
+  "description": "INJECTED REGRESSION: guidance converts km/h to m/s twice when sizing the announcement distance, so instructions come about 3.6x too late. Routes are unchanged.",
+  "speed_profile": "class_defaults",
+  "respect_turn_restrictions": true,
+  "turn_cost_model": "uniform",
+  "uniform_turn_s": 3.0,
+  "announce_lead_s": 10.0,
+  "announce_units_bug": true
+}

@@ -21,6 +21,19 @@ A real-time CAN bus reverse-engineering toolkit built in C++/Qt. CANVision decod
 
 ## Prerequisites
 
+For the optional headless Kafka bridge, durable Go fleet monitor, React dashboard,
+Docker Compose stack, tests, and measured mock-fleet results, see
+[Kafka fleet telemetry](FLEET.md). Kafka support is disabled by default; the Qt
+build below remains available.
+
+For the navigation release gate (OpenStreetMap routing, simulated fleet drives,
+SQL metrics over telemetry, and a noise-aware pass/fail gate that caught three
+injected navigation bugs), see [nav-validation](nav-validation/README.md) and its
+[results](nav-validation/results/REPORT.md).
+
+For the Rust tool that checks CAN interface definitions and generates embedded C
+from them, see [cangen](cangen/README.md).
+
 ```bash
 # Ubuntu 22.04+ / Debian
 sudo apt update

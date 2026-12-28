@@ -1,0 +1,5 @@
+fleet-monitor
+*.db
+*.db.lock
+bin
+coverage.out

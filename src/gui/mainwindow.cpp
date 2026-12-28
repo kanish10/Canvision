@@ -22,6 +22,7 @@
 
 #include <cstdio>
 #include <algorithm>
+#include <thread>
 
 // ── Reader thread ─────────────────────────────────────────────────────────────
 
@@ -30,9 +31,11 @@ void* MainWindow::readerThreadFunc(void* arg) {
     can_frame frame;
     while (ctx->running->load()) {
         if (ctx->interface->readFrame(frame)) {
+            ctx->frames_read->fetch_add(1, std::memory_order_relaxed);
             ctx->queue->push(frame);
         }
     }
+    ctx->finished->store(true);
     return nullptr;
 }
 
@@ -49,10 +52,15 @@ MainWindow::MainWindow(ICANInterface* can_iface, bool is_mock, QWidget* parent)
 
     // Start reader pthread
     reader_running_ = true;
-    reader_ctx_     = { can_iface_, &queue_, &reader_running_ };
+    reader_finished_ = false;
+    reader_ctx_     = { can_iface_, &queue_, &reader_running_, &reader_finished_, &frames_read_ };
+    measurement_start_ = std::chrono::steady_clock::now();
     if (pthread_create(&reader_thread_, nullptr, readerThreadFunc, &reader_ctx_) != 0) {
         fprintf(stderr, "MainWindow: failed to create reader thread\n");
         reader_running_ = false;
+        reader_finished_ = true;
+    } else {
+        reader_joinable_ = true;
     }
 
     // Refresh timer every 50ms
@@ -67,20 +75,29 @@ MainWindow::MainWindow(ICANInterface* can_iface, bool is_mock, QWidget* parent)
 }
 
 MainWindow::~MainWindow() {
-    timer_->stop();
     if (fuzzer_) fuzzer_->stop();
+    stopReaderAndDrain();
+}
+
+void MainWindow::stopReaderAndDrain() {
+    timer_->stop();
+    if (!reader_joinable_) return;
     reader_running_ = false;
-    // can_iface_->close() is called from main after MainWindow is destroyed
-    if (reader_running_.load() == false) {
-        pthread_join(reader_thread_, nullptr);
+    // A blocked queue push needs the consumer to keep draining during shutdown.
+    while (!reader_finished_.load()) {
+        onTimer();
+        std::this_thread::yield();
     }
+    pthread_join(reader_thread_, nullptr);
+    reader_joinable_ = false;
+    onTimer();
+    measurement_duration_ = std::chrono::duration<double>(
+        std::chrono::steady_clock::now() - measurement_start_).count();
 }
 
 void MainWindow::closeEvent(QCloseEvent* event) {
-    timer_->stop();
     if (fuzzer_) fuzzer_->stop();
-    reader_running_ = false;
-    pthread_join(reader_thread_, nullptr);
+    stopReaderAndDrain();
     event->accept();
 }
 

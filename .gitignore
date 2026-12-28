@@ -1,4 +1,14 @@
 build/
+build-*/
+**/node_modules/
+**/dist/
+**/.vite/
+**/*.tsbuildinfo
+**/*.db
+**/*.db.lock
+fleet-monitor/fleet-monitor
+fleet-monitor/bin/
+__pycache__/
 *.o
 *.a
 *.so
@@ -6,3 +16,6 @@ CMakeCache.txt
 CMakeFiles/
 cmake_install.cmake
 Makefile
+nav-validation/results/nav.db*
+nav-validation/results/telemetry/
+nav-validation/**/*.egg-info/

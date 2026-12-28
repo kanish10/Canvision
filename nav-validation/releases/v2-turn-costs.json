@@ -1,0 +1,10 @@
+{
+  "name": "v2-turn-costs",
+  "description": "Intended improvement: cost turns by direction (left 8 s, right 4 s, straight 1 s, U-turn 15 s) instead of a flat 3 s.",
+  "speed_profile": "class_defaults",
+  "respect_turn_restrictions": true,
+  "turn_cost_model": "by_direction",
+  "uniform_turn_s": 3.0,
+  "announce_lead_s": 10.0,
+  "announce_units_bug": false
+}

@@ -1,0 +1,8 @@
+source,workload,target_fps,requested_ids,requested_seconds,duration_seconds,frames_read,frames_processed,frames_per_second,distinct_ids,queue_dropped,socket_overruns,dropped_total,read_errors,peak_queue_depth,blocked_pushes,clustered_signals,cluster0,cluster1,cluster2,cluster3
+mock,native,0,12,60,60.003072940,25441,25441,423.994951483,12,0,NA,0,0,30,0,12,1,3,3,5
+mock,paced-random,1000,12,60,60.010284265,60005,60005,999.911944010,12,0,NA,0,0,133,0,12,4,2,1,5
+mock,paced-random,1000,128,60,60.558675780,60521,60521,999.377863213,128,0,NA,0,0,815,0,128,44,43,8,33
+mock,paced-random,5000,12,60,60.008977927,300012,300012,4999.451921427,12,0,NA,0,0,771,0,12,1,4,4,3
+mock,paced-random,5000,128,60,60.201126683,300569,300569,4992.747088982,128,0,NA,0,0,8192,0,128,33,38,26,31
+mock,paced-random,10000,12,60,60.007003369,600012,600012,9999.032884718,12,0,NA,0,0,1594,0,12,5,1,2,4
+mock,paced-random,10000,128,60,60.582270713,605570,605570,9995.828694979,128,0,NA,0,0,6000,0,128,30,38,33,27

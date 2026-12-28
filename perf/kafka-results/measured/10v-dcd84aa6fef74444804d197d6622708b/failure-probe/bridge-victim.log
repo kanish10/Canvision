@@ -1,0 +1,3 @@
+%3|1796365656.873|FAIL|canvision-bridge#producer-1| [thrd:localhost:19092/0]: localhost:19092/0: Connect to ipv6#[::1]:19092 failed: Connection refused (after 0ms in state CONNECT)
+%3|1796365656.873|ERROR|canvision-bridge#producer-1| [thrd:app]: canvision-bridge#producer-1: localhost:19092/0: Connect to ipv6#[::1]:19092 failed: Connection refused (after 0ms in state CONNECT)
+{"source":"mock","vehicle_count":1,"configured_rate_per_vehicle":100,"accepted":323,"delivered":323,"failed":0,"enqueue_errors":0,"duration_seconds":3.230401422,"session_id":"10v-dcd84aa6fef74444804d197d6622708b-failure-probe","per_vehicle":{"victim":{"accepted":323,"delivered":323,"failed":0,"last_sequence":323}}}

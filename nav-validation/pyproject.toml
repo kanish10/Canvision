@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "navval"
+version = "0.1.0"
+description = "Route-quality release gate for CANVision Fleet: OSM routing, simulated fleet telemetry, SQL metrics, median + 3xMAD gating"
+requires-python = ">=3.10"
+dependencies = ["osmium>=4.0", "matplotlib>=3.7"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.6"]
+
+[tool.setuptools]
+packages = ["navval"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "RUF"]
+ignore = ["E731"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["navval", "conftest"]

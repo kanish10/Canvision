@@ -29,6 +29,7 @@ MockCANInterface::~MockCANInterface() {
 bool MockCANInterface::open(const std::string& /*interface_name*/) {
     start_time_ = std::chrono::steady_clock::now();
     open_ = true;
+    steer_angle_ = 0.0;
 
     // Define all 12 signals with their intervals (milliseconds)
     signals_ = {
@@ -110,7 +111,7 @@ int64_t MockCANInterface::elapsedUs() const {
     return std::chrono::duration_cast<std::chrono::microseconds>(now - start_time_).count();
 }
 
-void MockCANInterface::generateFrame(can_frame& frame, uint32_t can_id, double t) const {
+void MockCANInterface::generateFrame(can_frame& frame, uint32_t can_id, double t) {
     std::memset(&frame, 0, sizeof(frame));
     frame.can_id  = can_id;
     frame.can_dlc = 8;
@@ -144,13 +145,12 @@ void MockCANInterface::generateFrame(can_frame& frame, uint32_t can_id, double t
         case ID_STEER: {
             // Random walk, bounded ±540°, signed 16-bit big-endian
             // Use a deterministic pseudo-random walk based on time
-            static double steer_angle = 0.0;
             // Advance by a small random-like step each call
             double step = std::sin(t * 7.3) * 8.0 + std::cos(t * 3.1) * 5.0;
-            steer_angle += step;
+            steer_angle_ += step;
             // Clamp
-            steer_angle = std::max(-540.0, std::min(540.0, steer_angle));
-            auto raw = static_cast<int16_t>(steer_angle);
+            steer_angle_ = std::max(-540.0, std::min(540.0, steer_angle_));
+            auto raw = static_cast<int16_t>(steer_angle_);
             auto uval = static_cast<uint16_t>(raw);
             frame.data[0] = (uval >> 8) & 0xFF;
             frame.data[1] = uval & 0xFF;

@@ -1,0 +1,13 @@
+$ docker --host unix:///var/run/docker.sock compose --project-name canvision-fleet exec -T redpanda rpk topic delete vehicle.can.frames fleet.alerts -X brokers=localhost:9092
+TOPIC               STATUS
+fleet.alerts        OK
+vehicle.can.frames  OK
+
+$ docker --host unix:///var/run/docker.sock compose --project-name canvision-fleet exec -T redpanda rpk topic create vehicle.can.frames -p 12 -r 1 -X brokers=localhost:9092
+TOPIC               STATUS
+vehicle.can.frames  OK
+
+$ docker --host unix:///var/run/docker.sock compose --project-name canvision-fleet exec -T redpanda rpk topic create fleet.alerts -p 3 -r 1 -X brokers=localhost:9092
+TOPIC         STATUS
+fleet.alerts  OK
+

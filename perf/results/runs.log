@@ -1,0 +1,63 @@
++ set -euo pipefail
+++ dirname perf/run-mock.sh
++ cd perf/..
++ export QT_QPA_PLATFORM=offscreen
++ QT_QPA_PLATFORM=offscreen
++ out=perf/results
++ mkdir -p perf/results
++ [[ -e perf/results/measurements.csv ]]
++ date -u --iso-8601=seconds
+2026-12-04T00:39:11+00:00
++ ./build/CANVisionPerf --source mock --seconds 60 --csv perf/results/measurements.csv --assignments perf/results/mock-native-clusters.csv
+QStandardPaths: XDG_RUNTIME_DIR not set, defaulting to '/tmp/runtime-agent'
+This plugin does not support propagateSizeHints()
+mock: 25441 processed in 60.00307294s; 423.994951483 frames/s; 12 IDs; peak queue 30; clustered 12
++ for rate in 1000 5000 10000
++ for ids in 12 128
++ date -u --iso-8601=seconds
+2026-12-04T00:40:11+00:00
++ ./build/CANVisionPerf --source mock --seconds 60 --rate 1000 --ids 12 --csv perf/results/measurements.csv --assignments perf/results/mock-1000-12-clusters.csv
+QStandardPaths: XDG_RUNTIME_DIR not set, defaulting to '/tmp/runtime-agent'
+This plugin does not support propagateSizeHints()
+mock: 60005 processed in 60.010284265s; 999.91194401 frames/s; 12 IDs; peak queue 133; clustered 12
++ for ids in 12 128
++ date -u --iso-8601=seconds
+2026-12-04T00:41:11+00:00
++ ./build/CANVisionPerf --source mock --seconds 60 --rate 1000 --ids 128 --csv perf/results/measurements.csv --assignments perf/results/mock-1000-128-clusters.csv
+QStandardPaths: XDG_RUNTIME_DIR not set, defaulting to '/tmp/runtime-agent'
+This plugin does not support propagateSizeHints()
+mock: 60521 processed in 60.55867578s; 999.377863213 frames/s; 128 IDs; peak queue 815; clustered 128
++ for rate in 1000 5000 10000
++ for ids in 12 128
++ date -u --iso-8601=seconds
+2026-12-04T00:42:12+00:00
++ ./build/CANVisionPerf --source mock --seconds 60 --rate 5000 --ids 12 --csv perf/results/measurements.csv --assignments perf/results/mock-5000-12-clusters.csv
+QStandardPaths: XDG_RUNTIME_DIR not set, defaulting to '/tmp/runtime-agent'
+This plugin does not support propagateSizeHints()
+mock: 300012 processed in 60.008977927s; 4999.45192143 frames/s; 12 IDs; peak queue 771; clustered 12
++ for ids in 12 128
++ date -u --iso-8601=seconds
+2026-12-04T00:43:12+00:00
++ ./build/CANVisionPerf --source mock --seconds 60 --rate 5000 --ids 128 --csv perf/results/measurements.csv --assignments perf/results/mock-5000-128-clusters.csv
+QStandardPaths: XDG_RUNTIME_DIR not set, defaulting to '/tmp/runtime-agent'
+This plugin does not support propagateSizeHints()
+mock: 300569 processed in 60.201126683s; 4992.74708898 frames/s; 128 IDs; peak queue 8192; clustered 128
++ for rate in 1000 5000 10000
++ for ids in 12 128
++ date -u --iso-8601=seconds
+2026-12-04T00:44:12+00:00
++ ./build/CANVisionPerf --source mock --seconds 60 --rate 10000 --ids 12 --csv perf/results/measurements.csv --assignments perf/results/mock-10000-12-clusters.csv
+QStandardPaths: XDG_RUNTIME_DIR not set, defaulting to '/tmp/runtime-agent'
+This plugin does not support propagateSizeHints()
+mock: 600012 processed in 60.007003369s; 9999.03288472 frames/s; 12 IDs; peak queue 1594; clustered 12
++ for ids in 12 128
++ date -u --iso-8601=seconds
+2026-12-04T00:45:13+00:00
++ ./build/CANVisionPerf --source mock --seconds 60 --rate 10000 --ids 128 --csv perf/results/measurements.csv --assignments perf/results/mock-10000-128-clusters.csv
+QStandardPaths: XDG_RUNTIME_DIR not set, defaulting to '/tmp/runtime-agent'
+This plugin does not support propagateSizeHints()
+mock: 605570 processed in 60.582270713s; 9995.82869498 frames/s; 128 IDs; peak queue 6000; clustered 128
++ date -u --iso-8601=seconds
+2026-12-04T00:46:13+00:00
++ python3 perf/verify-results.py perf/results/measurements.csv
+PASS: 7 60-second mock runs; read = drain = per-ID totals; rates and cluster counts verified

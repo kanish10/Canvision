@@ -31,6 +31,8 @@ struct ReaderContext {
     ICANInterface*            interface;
     ThreadSafeQueue<can_frame>* queue;
     std::atomic<bool>*        running;
+    std::atomic<bool>*        finished;
+    std::atomic<uint64_t>*    frames_read;
 };
 
 // Main application window.
@@ -40,6 +42,17 @@ class MainWindow : public QMainWindow {
 public:
     explicit MainWindow(ICANInterface* can_iface, bool is_mock, QWidget* parent = nullptr);
     ~MainWindow() override;
+
+    // Stop the producer, drain every accepted frame on the GUI thread, and join.
+    // Also used by the measurement harness; does not change the 50ms refresh path.
+    void stopReaderAndDrain();
+    bool readerStarted() const { return reader_joinable_; }
+    double measurementDuration() const { return measurement_duration_; }
+    uint64_t framesRead() const { return frames_read_.load(); }
+    uint64_t framesProcessed() const { return total_frames_received_; }
+    size_t peakQueueDepth() const { return queue_.peakDepth(); }
+    uint64_t blockedPushes() const { return queue_.blockedPushes(); }
+    std::vector<CANSignalState> measurementSnapshot() const { return signal_db_.getSnapshot(); }
 
 protected:
     void closeEvent(QCloseEvent* event) override;
@@ -64,6 +77,11 @@ private:
     // Reader thread
     pthread_t     reader_thread_;
     std::atomic<bool> reader_running_{ false };
+    std::atomic<bool> reader_finished_{ true };
+    std::atomic<uint64_t> frames_read_{ 0 };
+    bool reader_joinable_{ false };
+    std::chrono::steady_clock::time_point measurement_start_;
+    double measurement_duration_{ 0.0 };
     ReaderContext     reader_ctx_;
     static void* readerThreadFunc(void* arg);
 

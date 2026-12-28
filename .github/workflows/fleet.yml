@@ -1,0 +1,85 @@
+name: Fleet pipeline
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  monitor:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: fleet-monitor
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with:
+          go-version-file: fleet-monitor/go.mod
+          cache-dependency-path: fleet-monitor/go.sum
+      - run: go test -race -count=1 -timeout=180s ./...
+      - run: go vet ./...
+
+  bridge:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update && sudo apt-get install -y cmake g++ pkg-config librdkafka-dev
+      - run: cmake -S . -B build-bridge -DCMAKE_BUILD_TYPE=Release -DCANVISION_GUI=OFF -DCANVISION_KAFKA=ON
+      - run: cmake --build build-bridge --parallel 2
+
+  dashboard:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: fleet-dashboard
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: fleet-dashboard/package-lock.json
+      - run: npm ci
+      - run: npm run build
+
+  nav-validation:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: nav-validation
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -e '.[dev]'
+      - run: ruff check navval tests && ruff format --check navval tests
+      - run: pytest -q
+      - name: Gate demo (small matrix)
+        run: |
+          python -m navval run --releases releases/*.json --seeds 1-3 --drives 40 --out ci-results
+          python -m navval gate --db ci-results/nav.db --baseline v1-baseline --candidate v2-turn-costs
+          for bad in v3-flat-speed v4-guidance-units v5-no-restrictions; do
+            if python -m navval gate --db ci-results/nav.db --baseline v1-baseline --candidate "$bad"; then
+              echo "gate should have blocked $bad"; exit 1
+            fi
+          done
+
+  cangen:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: cangen
+    steps:
+      - uses: actions/checkout@v4
+      - run: cargo fmt --check
+      - run: cargo clippy --release --all-targets
+      - run: cargo test --release
+      - run: python3 scripts/mutation_check.py
+      - name: Read the simulated bus through the generated header
+        run: |
+          g++ -std=c++17 -Wall -Wextra -Werror -I../src tests/mock_bus.cpp ../src/core/mock_can_interface.cpp -o mock_bus
+          ./mock_bus

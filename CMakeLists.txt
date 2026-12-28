@@ -3,6 +3,24 @@ project(CANVision VERSION 1.0 LANGUAGES CXX)
 
 set(CMAKE_CXX_STANDARD 17)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
+option(CANVISION_GUI "Build the Qt application and offscreen performance harness" ON)
+option(CANVISION_KAFKA "Build the headless librdkafka fleet bridge" OFF)
+find_package(Threads REQUIRED)
+
+if(CANVISION_KAFKA)
+    find_package(PkgConfig REQUIRED)
+    pkg_check_modules(RDKAFKA REQUIRED IMPORTED_TARGET rdkafka)
+    add_executable(canvision-bridge
+        src/bridge/main.cpp
+        src/core/mock_can_interface.cpp
+        src/core/socketcan_interface.cpp
+    )
+    target_include_directories(canvision-bridge PRIVATE src)
+    target_link_libraries(canvision-bridge PRIVATE PkgConfig::RDKAFKA Threads::Threads)
+    target_compile_options(canvision-bridge PRIVATE -Wall -Wextra -Wpedantic)
+endif()
+
+if(CANVISION_GUI)
 set(CMAKE_AUTOMOC ON)
 set(CMAKE_AUTORCC ON)
 set(CMAKE_AUTOUIC ON)
@@ -22,7 +40,6 @@ else()
 endif()
 
 set(SOURCES
-    src/main.cpp
     src/core/socketcan_interface.cpp
     src/core/mock_can_interface.cpp
     src/core/signal_database.cpp
@@ -35,20 +52,25 @@ set(SOURCES
     src/gui/cluster_view.cpp
 )
 
-add_executable(CANVision ${SOURCES})
+add_executable(CANVision src/main.cpp ${SOURCES})
+add_executable(CANVisionPerf perf/measure.cpp ${SOURCES})
 
-target_include_directories(CANVision PRIVATE src)
+foreach(target CANVision CANVisionPerf)
+    target_include_directories(${target} PRIVATE src)
 
-if(Qt6_FOUND)
-    target_link_libraries(CANVision PRIVATE Qt6::Widgets pthread)
-else()
-    target_link_libraries(CANVision PRIVATE Qt5::Widgets pthread)
-endif()
+    if(Qt6_FOUND)
+        target_link_libraries(${target} PRIVATE Qt6::Widgets pthread)
+    else()
+        target_link_libraries(${target} PRIVATE Qt5::Widgets pthread)
+    endif()
 
-# Compiler warnings
-target_compile_options(CANVision PRIVATE
-    -Wall
-    -Wextra
-    -Wpedantic
-    -Wno-unused-parameter
-)
+    # Compiler warnings
+    target_compile_options(${target} PRIVATE
+        -Wall
+        -Wextra
+        -Wpedantic
+        -Wno-unused-parameter
+    )
+endforeach()
+
+endif() # CANVISION_GUI

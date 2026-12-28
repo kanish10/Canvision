@@ -1,0 +1,13 @@
+source,workload,can_id_hex,frames,history_samples,cluster
+mock,native,0xb6,5916,500,1
+mock,native,0x1a4,5915,500,1
+mock,native,0x2c1,5914,500,1
+mock,native,0x3d0,2978,500,3
+mock,native,0x3e0,2978,500,2
+mock,native,0x410,600,500,3
+mock,native,0x420,600,500,2
+mock,native,0x500,120,120,3
+mock,native,0x501,120,120,3
+mock,native,0x610,120,120,3
+mock,native,0x620,120,120,2
+mock,native,0x7e0,60,60,0

@@ -1,0 +1,10 @@
+{
+  "name": "v5-no-restrictions",
+  "description": "INJECTED REGRESSION: the map loader update drops OSM turn-restriction relations, so the router plans turns that are not allowed.",
+  "speed_profile": "class_defaults",
+  "respect_turn_restrictions": false,
+  "turn_cost_model": "uniform",
+  "uniform_turn_s": 3.0,
+  "announce_lead_s": 10.0,
+  "announce_units_bug": false
+}

@@ -1,0 +1,13 @@
+source,workload,can_id_hex,frames,history_samples,cluster
+mock,paced-random,0x100,50001,500,1
+mock,paced-random,0x101,50001,500,3
+mock,paced-random,0x102,50001,500,0
+mock,paced-random,0x103,50001,500,2
+mock,paced-random,0x104,50001,500,2
+mock,paced-random,0x105,50001,500,3
+mock,paced-random,0x106,50001,500,0
+mock,paced-random,0x107,50001,500,0
+mock,paced-random,0x108,50001,500,3
+mock,paced-random,0x109,50001,500,0
+mock,paced-random,0x10a,50001,500,3
+mock,paced-random,0x10b,50001,500,0

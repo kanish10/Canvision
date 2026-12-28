@@ -1,0 +1,3 @@
+# Keep captured evidence verbatim, including CSV CRLF and tool log spacing.
+perf/kafka-results/measured/** -whitespace
+perf/kafka-results/measurements.csv -whitespace
