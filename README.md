@@ -31,6 +31,9 @@ SQL metrics over telemetry, and a noise-aware pass/fail gate that caught three
 injected navigation bugs), see [nav-validation](nav-validation/README.md) and its
 [results](nav-validation/results/REPORT.md).
 
+For the Rust tool that checks CAN interface definitions and generates embedded C
+from them, see [cangen](cangen/README.md).
+
 ```bash
 # Ubuntu 22.04+ / Debian
 sudo apt update

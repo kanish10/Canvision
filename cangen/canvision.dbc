@@ -1,0 +1,44 @@
+VERSION "1"
+
+BU_: Vehicle CANVision
+
+BO_ 182 Speed: 8 Vehicle
+ SG_ VehicleSpeed : 7|16@0+ (0.01,0) [0|200] "km/h" CANVision
+
+BO_ 420 Engine: 8 Vehicle
+ SG_ EngineSpeed : 7|16@0+ (1,0) [800|6000] "rpm" CANVision
+
+BO_ 705 Steering: 8 Vehicle
+ SG_ SteeringAngle : 7|16@0- (1,0) [-540|540] "deg" CANVision
+
+BO_ 976 Brake: 8 Vehicle
+ SG_ BrakePressure : 0|8@1+ (1,0) [0|255] "" CANVision
+
+BO_ 992 Throttle: 8 Vehicle
+ SG_ ThrottlePosition : 0|8@1+ (1,0) [0|255] "" CANVision
+
+BO_ 1040 Coolant: 8 Vehicle
+ SG_ CoolantTemp : 0|8@1+ (1,0) [0|120] "degC" CANVision
+
+BO_ 1056 Oil: 8 Vehicle
+ SG_ OilTemp : 0|8@1+ (1,0) [0|255] "" CANVision
+
+BO_ 1280 TurnSignal: 8 Vehicle
+ SG_ TurnActive : 0|1@1+ (1,0) [0|1] "" CANVision
+
+BO_ 1281 Lights: 8 Vehicle
+ SG_ HeadlightsOn : 1|1@1+ (1,0) [0|1] "" CANVision
+
+BO_ 1552 Doors: 8 Vehicle
+ SG_ FrontLeftOpen : 0|1@1+ (1,0) [0|1] "" CANVision
+ SG_ FrontRightOpen : 1|1@1+ (1,0) [0|1] "" CANVision
+ SG_ RearLeftOpen : 2|1@1+ (1,0) [0|1] "" CANVision
+ SG_ RearRightOpen : 3|1@1+ (1,0) [0|1] "" CANVision
+
+BO_ 1568 Seatbelts: 8 Vehicle
+ SG_ BeltMask : 0|8@1+ (1,0) [0|255] "" CANVision
+
+BO_ 2016 Diagnostics: 8 Vehicle
+ SG_ DiagnosticPayload : 0|64@1+ (1,0) [0|0] "" CANVision
+
+CM_ "The 12 messages that CANVision's simulated bus sends (src/core/mock_can_interface.cpp).";
