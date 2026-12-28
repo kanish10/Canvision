@@ -67,3 +67,19 @@ jobs:
               echo "gate should have blocked $bad"; exit 1
             fi
           done
+
+  cangen:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: cangen
+    steps:
+      - uses: actions/checkout@v4
+      - run: cargo fmt --check
+      - run: cargo clippy --release --all-targets
+      - run: cargo test --release
+      - run: python3 scripts/mutation_check.py
+      - name: Read the simulated bus through the generated header
+        run: |
+          g++ -std=c++17 -Wall -Wextra -Werror -I../src tests/mock_bus.cpp ../src/core/mock_can_interface.cpp -o mock_bus
+          ./mock_bus

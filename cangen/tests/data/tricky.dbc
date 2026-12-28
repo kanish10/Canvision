@@ -1,0 +1,47 @@
+VERSION ""
+
+BO_ 256 Motorola: 8 A
+ SG_ Crosses : 3|12@0- (0.5,-10) [-1034|1013.5] "Nm" B
+ SG_ Tail : 23|40@0+ (1,0) [0|0] "" B
+
+BO_ 2566848513 Extended: 8 A
+ SG_ int : 0|8@1+ (1,0) [0|255] "" B
+ SG_ 3rd : 8|3@1- (1,0) [-4|3] "" B
+
+BO_ 512 Muxed: 8 A
+ SG_ Page M : 0|4@1+ (1,0) [0|15] "" B
+ SG_ Always : 4|4@1+ (1,0) [0|15] "" B
+ SG_ Volts m0 : 8|16@1+ (0.01,0) [0|655.35] "V" B
+ SG_ Amps m1 : 8|16@1- (0.1,0) [-3276.8|3276.7] "A" B
+ SG_ Wide m1 : 24|40@1- (1,0) [0|0] "" B
+
+BO_ 768 Floats: 12 A
+ SG_ Single : 0|32@1- (1,0) [0|0] "" B
+ SG_ Pair : 32|64@1- (1,0) [0|0] "" B
+
+BO_ 1024 Whole: 8 A
+ SG_ All : 7|64@0- (1,0) [0|0] "*/ int x; /*" B
+
+BO_ 1025 Empty: 0 A
+
+BO_ 1026 Fd: 64 A
+ SG_ Last : 511|1@1+ (1,0) [0|1] "" B
+ SG_ Middle : 263|33@0+ (1,0) [0|0] "" B
+
+BO_ 1027 Neighbours: 8 A
+ SG_ Seven : 0|7@1+ (1,0) [0|127] "" B
+ SG_ One : 7|1@1+ (1,0) [0|1] "" B
+ SG_ Top : 15|7@0- (1,0) [-64|63] "" B
+
+BO_ 1028 SharedByte: 8 A
+ SG_ Mode M : 0|2@1+ (1,0) [0|3] "" B
+ SG_ Fixed : 2|2@1+ (1,0) [0|3] "" B
+ SG_ Low m1 : 4|4@1+ (1,0) [0|15] "" B
+ SG_ High m2 : 4|12@1- (1,0) [-2048|2047] "" B
+
+CM_ BO_ 256 "A comment that spans lines
+BO_ 99 NotAMessage: 8 A
+ and mentions SG_ too";
+VAL_ 256 Crosses 0 "Off" 1 "On" -1 "Not available" 2 "on" ;
+SIG_VALTYPE_ 768 Single : 1;
+SIG_VALTYPE_ 768 Pair : 2;
